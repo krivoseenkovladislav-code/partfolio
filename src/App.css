@@ -1,0 +1,312 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  transition: background-color 0.8s;
+}
+
+
+
+/*all tegs section*/
+section {
+  padding: 10px 20px;
+}
+
+/*toggle settings*/
+.toggle-box {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    gap: 10px;
+}
+
+.toggle-switch {
+    width: 60px;
+    height: 30px;
+    background-color: #ccc;
+    border-radius: 30px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.toggle-switch.light {
+
+    background-color: rgb(102, 6, 105);
+}
+
+.toggle-switch.dark {
+    background-color: rgb(225, 2, 255);
+}
+
+.toggle-circle {
+    width: 26px;
+    height: 26px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.5s;
+}
+
+.toggle-switch.dark .toggle-circle {
+    transform: translateX(30px);
+}
+
+.toggle-label {
+    font-size: 1rem;
+    color: inherit;
+}
+
+/*About settings*/
+.section-box .first{
+  font-weight: bold;
+}
+
+.section-box {
+  font-size: 30px;
+  max-width: 900px;
+  margin-top: 200px;
+  margin-bottom: 100px;
+  margin-left: 50px;
+  padding: 10px;
+  padding-top: 0px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px 10px rgb(109, 87, 114);
+  transition: background-color 0.8s ease;
+}
+
+.app.light .section-box{
+  background-color: rgba(181, 117, 206, 0.438);
+}
+
+.app.dark .section-box{
+  background-color: rgb(32, 14, 32);
+}
+
+/*picturies settings*/
+#about {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 200px;
+}
+
+.photo-box {
+  display: flex;
+  flex-direction: row;
+}
+
+
+.about-photo {
+  margin-top: 350px;
+  margin-left: 200px;
+  width: 400px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 0 20px 5px rgb(109, 87, 114); 
+  transition: transform 0.8s ease;
+  
+}
+
+.about-photo:hover {
+  transform: scale(1.5);
+  box-shadow: 0 0 25px 10px rgb(255, 255, 255);
+}
+
+.capt {
+  text-align: center;
+  margin-top: 300px;
+  font-size: 16px;
+  color: inherit;
+}
+
+.captsize{
+  font-size: 20px;
+  font-style: oblique;
+  font-weight: bold;
+}
+
+.show{
+  font-size: 13px;
+  font-weight: normal;
+}
+
+/*projects settings*/
+.projectsec{
+  font-size: 30px;
+  max-width: 900px;
+  margin-top: 200px;
+  margin-left: 50px;
+  padding: 10px;
+  padding-top: 0px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px 10px rgb(109, 87, 114);
+  transition: background-color 0.8s ease;
+}
+.app.light .projectsec{
+  background-color: rgba(181, 117, 206, 0.438);
+}
+
+.app.dark .projectsec{
+  background-color: rgb(32, 14, 32);
+}
+
+.projectlink {
+  text-decoration: none;
+  font-size: 30px;
+  transition: color 0.3s ease;
+  text-shadow:0 0 8px rgb(168, 19, 161);
+}
+
+.app.light .projectlink {
+  color: black;
+}
+
+.app.dark .projectlink {
+  color: white;
+}
+
+.projectlink:hover {
+  text-decoration: underline;
+}
+
+
+/*Hello settings*/
+.hello {
+  font-size: 8rem;
+  font-weight: 800;
+  text-align: center;
+  margin-top: 450px;
+  letter-spacing: 15px;
+  transition: color 0.8s ease;
+  
+}
+
+.app.light .hello {
+  color: rgb(55, 14, 56);
+  text-shadow: 0 0 50px rgb(71, 11, 68);
+}
+
+.app.dark .hello {
+  color: rgb(225, 2, 255);
+  text-shadow: 0 0 50px rgb(168, 19, 161);
+}
+
+.mypartfolio {
+  font-size: 3rem;
+  font-weight: 800;
+  text-align: center;
+  margin-top: 5px;
+  margin-bottom: 280px;
+  letter-spacing: 10px;
+  transition: color 0.8s ease;
+}
+
+.app.light .mypartfolio {
+  color: rgb(55, 14, 56);
+  text-shadow: 0 0 30px rgb(71, 11, 68);
+}
+
+.app.dark .mypartfolio {
+  color: rgb(225, 2, 255);
+  text-shadow: 0 0 50px rgb(168, 19, 161);
+}
+
+/*Navbar settings*/
+.navbar {
+  position: fixed;
+  top: 20px;
+  left: 30px;
+  display: flex;
+  gap: 20px;
+  z-index: 1000;
+}
+
+.navbar a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+  text-shadow:0 0 8px rgb(168, 19, 161);
+}
+
+.app.light .navbar a {
+  color: black;
+}
+
+.app.dark .navbar a {
+  color: white;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/*coffee*/
+.art {
+  font-size: 20px;
+  font-weight: 1000;
+  margin-top: 200px;
+  margin-bottom: 5px;
+  letter-spacing: 5px;
+  transition: color 0.8s ease;
+}
+
+.somecoffee-box{
+  position:absolute;
+  top: 3000px;
+  right: 400px;
+  z-index: 10;
+}
+
+/*steam*/
+.view{
+  font-size: 20px;
+  font-weight: 1000;
+  margin-top: 200px;
+  margin-bottom: 5px;
+  letter-spacing: 5px;
+  transition: color 0.8s ease;
+  animation: wave 7s ease infinite
+}
+
+@keyframes wave {
+  0% {
+    transform: translate(0px, 0px);
+  }
+  25% {
+    transform: translate(30px, 30px);
+  }
+  50% {
+    transform: translate(10px, 60px);
+  }
+  75% {
+    transform: translate(-30px, 30px)
+  }
+  100% {
+    transform: translate(0px, 0px);
+  }
+
+}
+.steam-box{
+  position:absolute;
+  top: 2500px;
+  right: 600px;
+  z-index: 10;
+}
+
+
+/*footer*/
+.mysite{
+  margin-left: 500px;
+  margin-right: 500px;
+  text-align:center
+}
