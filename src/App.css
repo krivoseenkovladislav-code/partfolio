@@ -280,22 +280,20 @@ section {
 
 @keyframes wave {
   0% {
-    transform: translate(0px, 0px);
-  }
-  25% {
-    transform: translate(30px, 30px);
+    transform: translate(0px, 0px)
   }
   50% {
-    transform: translate(10px, 60px);
+    transform: translate(10px, 60px)
   }
   75% {
     transform: translate(-30px, 30px)
   }
   100% {
-    transform: translate(0px, 0px);
+    transform: translate(0px, 0px)
   }
 
 }
+
 .steam-box{
   position:absolute;
   top: 2500px;
